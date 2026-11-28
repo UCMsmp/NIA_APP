@@ -1,0 +1,14 @@
+{
+  "name": "NIA · Noticias sobre la IA",
+  "short_name": "NIA",
+  "description": "Aplicación para acceder a la web original NIA, sin alterar sus artículos, imágenes ni diseño.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [
+    {"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
+  ]
+}
